@@ -22,16 +22,16 @@ The through-line: **trust is a UX surface.** Show the reasoning, scope the auton
 
 <br>
 
-## `02` · MIMIR·OS — THE NIGHT SHIFT
+## `02` · MIMIR·OS 2.0 — THE NIGHT SHIFT
 
-<img src="assets/projects/mimir-hud.gif" alt="MIMIR·OS live HUD: services, vitals, schedules and agent decisions" width="100%">
+<img src="assets/projects/mimir-hud.gif" alt="MIMIR·OS 2.0 hovering 3D Servo-Skull Hololith and Astropath tablet cockpit (10s loop)" width="100%">
 
-**A personal AI operating system on one Mac mini.** Mail, calendar, media, voice and hardware, run by a local-first agent that asks before it acts. Every decision it makes lands in a ledger (`ASK` → `SEEN` → `DISPATCH`) so I can see what it wanted to do, not just what it did.
+**A personal AI operating system on one Mac mini.** Mail, calendar, media, voice, hardware, UniFi network, and LoRa mesh — run by a local-first agent that asks before it acts. Every side-effect waits for **"Make it so"** or a tap on a HUD approval decree.
 
-- **Stack:** OpenClaw gateway · Claude Code · Ollama (local models) · LiteLLM · Qdrant · Docker · TypeScript HUD
-- **Voice in, voice out.** Talk to it, or don't. It runs on heartbeats either way.
-- **Local-first by default.** Cloud models are a fallback, not a dependency, and API spend sits on the dashboard where I can't ignore it.
-- **MimirOS Kit:** the starter kit version, so you can build your own. Extended from [Jarvis OS](https://github.com/MCKRUZ/jarvis-os) by McKruz.
+- **MimirOS 2.0 HUD:** React/Vite command deck + real-time **Three.js 3D Servo-Skull** backed by a live Positronic Brain wiki graph, with **Standard** desktop, **Astropath** iPad cockpit, mobile, and floating **Pocket** modes.
+- **Full-duplex VOX:** Local **Whisper `large-v3-turbo`** on Apple Silicon Metal in, local **Kokoro-82M** baritone voice out, with Web Audio Vox-Caster DSP.
+- **Local-first by default:** Resident **Qwen4-35B-A3B** via Ollama on Apple Silicon handles media, sub-agents, vision QA, and canvas diagrams at $0/token; native Anthropic Claude models sit behind LiteLLM with a hard monthly cap.
+- **Infrastructure:** OpenClaw gateway · OrbStack · Claude Code · LiteLLM · isolated Chromium + Squid egress sandbox · 1,500+ automated tests. Extended from [Jarvis OS](https://github.com/MCKRUZ/jarvis-os) by McKruz.
 
 It's my lab for the exact questions I solve at work: autonomy levels, consent, memory, and what a good "needs you" alert actually looks like.
 
@@ -44,6 +44,18 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://clankersandcoffee.com"><img src="assets/projects/clankers.jpg" alt="Clankers & Coffee podcast"></a>
+<br><b><a href="https://clankersandcoffee.com">Clankers &amp; Coffee</a></b><br>
+<sub>AI without artifice. Podcast site built in Astro with custom art pipelines, chapters and audio player.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://guns-are-democracy-portal.netlify.app"><img src="assets/projects/guns-are-democracy.jpg" alt="Guns Are Democracy book cover & 3D portal"></a>
+<br><b><a href="https://guns-are-democracy-portal.netlify.app">Guns Are Democracy</a></b><br>
+<sub>Book cover exploration &amp; client portal for C.B. Robertson — holographic Three.js hero and interactive flip-open 3D book mockups.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://dncreative.studio"><img src="assets/projects/dncreative.jpg" alt="DN Creative Studio"></a>
 <br><b><a href="https://dncreative.studio">DN Creative Studio</a></b><br>
 <sub>My design studio. Brand system, live generative topo, the works. Design that doesn't blend in.</sub>
@@ -51,14 +63,14 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <a href="https://dannemirovsky.com"><img src="assets/projects/portfolio.jpg" alt="Dan Nemirovsky portfolio"></a>
 <br><b><a href="https://dannemirovsky.com">dannemirovsky.com</a></b><br>
-<sub>Portfolio & case studies. Prudential's LIV, Northwell's design system, and the receipts.</sub>
+<sub>Portfolio &amp; case studies. Prudential's LIV, Northwell's design system, and the receipts.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://hekbot.netlify.app"><img src="assets/projects/hekbot.jpg" alt="HekBot"></a>
 <br><b><a href="https://hekbot.netlify.app">HekBot</a></b><br>
-<sub>AI fitness, nutrition & solar coach. React · Vite · Supabase · Google Fit · an LLM that nags with love.</sub>
+<sub>AI fitness, nutrition &amp; solar coach. React · Vite · Supabase · Google Fit · an LLM that nags with love.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://hub.dncreative.studio"><img src="assets/projects/designhub.jpg" alt="DN Design Hub"></a>
@@ -87,7 +99,7 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <a href="https://orderoffire.netlify.app"><img src="assets/projects/orderoffire.jpg" alt="The Order of Fire"></a>
 <br><b><a href="https://orderoffire.netlify.app">The Order of Fire</a></b><br>
-<sub>Brand & design system for a men's brotherhood. Mark, type, voice and rules, in one living guide.</sub>
+<sub>Brand &amp; design system for a men's brotherhood. Mark, type, voice and rules, in one living guide.</sub>
 </td>
 </tr>
 <tr>
@@ -99,8 +111,9 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <b>Off the browser</b><br><br>
 <b>DNC Widgets</b> · <sub>Swift · Liquid Glass macOS widgets for Mac stats, network and Claude plan usage.</sub><br><br>
-<b><a href="https://github.com/Medhuvir/AlienwareX14-RBG">AlienRGB</a></b> · <sub>C# · Replaced a bloated, cloud-gated vendor app with a tray utility that talks straight to the USB HID controller.</sub><br><br>
-<b>Client design hubs</b> · <sub>Private brand portals for studio clients. Ask nicely.</sub>
+<b>Local AI Orchestration</b> · <sub>Multi-agent coding workers dispatching bounded tasks across a Mac mini and Windows GPU rig in isolated git worktrees.</sub><br><br>
+<b>Mimir-Mesh</b> · <sub>Python + JS · Heltec LoRa / MeshCore companion daemon and live coverage map integrated into the HUD.</sub><br><br>
+<b><a href="https://github.com/Medhuvir/AlienwareX14-RBG">AlienRGB</a></b> · <sub>C# · Replaced a bloated, cloud-gated vendor app with a tray utility that talks straight to the USB HID controller.</sub>
 </td>
 </tr>
 </table>
@@ -111,7 +124,7 @@ Designed, built and deployed end to end. Brand → system → code → productio
 
 | | |
 |:--|:--|
-| **Google** · Staff UX, Core AI | Agentic UX for Finance, Payroll & Vendor Management |
+| **Google** · Staff UX, Core AI | Agentic UX for Finance, Payroll &amp; Vendor Management |
 | **Prudential** · Director, UX | Shipped **LIV**, Prudential's first AI product, 0→1 in 12 months. **6 CX industry awards.** PruXpress redesign: **+15 NPS.** Scaled 8 → 16 Agile teams (+45% throughput) |
 | **Northwell Health** · Director, UX | Built the design org from **0 → 15+ designers.** First design language; **37 microsites → one domain**, WCAG 2.1 baseline |
 | **DealerTrack** | Chrome vehicle configurator, an automotive-industry first |
@@ -128,12 +141,12 @@ Designed, built and deployed end to end. Brand → system → code → productio
 - **Systems over snowflakes.** Tokens, components, voice. Then go fast.
 - **Ship, then sand.** Strong opinions, loosely held, tested with real users.
 
-**Toolkit:** Figma · Claude Code · OpenClaw · Ollama · React · TypeScript · Supabase · Netlify · Swift · Adobe CC · a Mac mini that never sleeps
+**Toolkit:** Figma · Claude Code · OpenClaw · Ollama · OrbStack · React · Astro · TypeScript · Three.js · Whisper · Kokoro · Supabase · Netlify · Swift · Adobe CC · a Mac mini that never sleeps
 
 <br>
 
 ## `06` · CONNECT
 
-**[LinkedIn](https://www.linkedin.com/in/dannemirovsky/)** · **[Portfolio](https://dannemirovsky.com)** · **[DN Creative Studio](https://dncreative.studio)** · **[Design Hub](https://hub.dncreative.studio)**
+**[LinkedIn](https://www.linkedin.com/in/dannemirovsky/)** · **[Portfolio](https://dannemirovsky.com)** · **[DN Creative Studio](https://dncreative.studio)** · **[Design Hub](https://hub.dncreative.studio)** · **[Clankers &amp; Coffee](https://clankersandcoffee.com)**
 
-<sub>New York · Designed & built by DN Creative · Design that doesn't blend in.</sub>
+<sub>New York · Designed &amp; built by DN Creative · Design that doesn't blend in.</sub>
