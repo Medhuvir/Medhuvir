@@ -63,7 +63,7 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <a href="https://dannemirovsky.com"><img src="assets/projects/portfolio.jpg" alt="Dan Nemirovsky portfolio"></a>
 <br><b><a href="https://dannemirovsky.com">dannemirovsky.com</a></b><br>
-<sub>Portfolio &amp; case studies. Prudential's LIV, Northwell's design system, and the receipts.</sub>
+<sub>Design Leader · AI Builder · Org Fixer. Interactive holographic bust, Hot Takes archive, ⌘K search, and case studies from Google, Prudential and Northwell.</sub>
 </td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <a href="https://hub.dncreative.studio"><img src="assets/projects/designhub.jpg" alt="DN Design Hub"></a>
 <br><b><a href="https://hub.dncreative.studio">DN Design Hub</a></b><br>
-<sub>A curated archive of UX / AI artifacts and skill toolkits for builders. Data-driven, zero framework.</sub>
+<sub>One Hub to Rule Them All — free, searchable resource archive for UX &amp; AI builders: Claude skills, agent architecture, local AI and design systems.</sub>
 </td>
 </tr>
 <tr>
@@ -99,7 +99,7 @@ Designed, built and deployed end to end. Brand → system → code → productio
 <td width="50%" valign="top">
 <a href="https://orderoffire.netlify.app"><img src="assets/projects/orderoffire.jpg" alt="The Order of Fire"></a>
 <br><b><a href="https://orderoffire.netlify.app">The Order of Fire</a></b><br>
-<sub>Brand &amp; design system for a men's brotherhood. Mark, type, voice and rules, in one living guide.</sub>
+<sub>Edition I brand &amp; design system — metallic 3D mark, archetypes, canonized glyphs, materials and visual law in one living guide.</sub>
 </td>
 </tr>
 <tr>
